@@ -1,4 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio
+
+My personal portfolio website built with Next.js, React, and Tailwind CSS.
+
+## 🎯 Features
+
+- ✨ Modern, responsive design
+- 🚀 Built with Next.js for optimal performance
+- 📱 Mobile-friendly
+- 🎨 Beautiful UI with Tailwind CSS
+- 📧 Contact form
+- 🔍 SEO optimized
+- ⚡ Fast loading times
+
+## 🛠️ Technologies
+
+- **Framework**: Next.js 16
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Runtime**: Node.js
 
 ## Getting Started
 
